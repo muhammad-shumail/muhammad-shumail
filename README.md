@@ -187,16 +187,7 @@ Linux, Docker and Kubernetes, through self-study.
 ---
  
 ## 📊 GitHub Stats
- 
-<div align="center">
- 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=muhammad-shumail&theme=dark&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&card_width=500)
- 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=muhammad-shumail&theme=dark&hide_border=true&layout=compact&card_width=500)
- 
-</div>
- 
----
+ ---
  
 <div align="center">
  
